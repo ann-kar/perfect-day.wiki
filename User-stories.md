@@ -11,6 +11,7 @@ habits / tasks
 7. see that my habit is getting stronger/weaker by its color
 
 main task
+
 8. add a main task for the day
 9. specify how many parts it has
 10. click on the parts to mark them as done
